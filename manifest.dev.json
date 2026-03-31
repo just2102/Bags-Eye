@@ -1,0 +1,28 @@
+{
+  "action": {
+    "default_icon": "public/dev-icon-32.png",
+    "default_popup": "src/pages/popup/index.html"
+  },
+  "icons": {
+    "128": "public/dev-icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/pages/content/style.css",
+        "icon-128.png",
+        "icon-32.png",
+        "bags-icon.png"
+      ],
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://github.com/*"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "https://public-api-v2.bags.fm/*",
+    "https://api2.bags.fm/*"
+  ]
+}
